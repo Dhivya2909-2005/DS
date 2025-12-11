@@ -1,0 +1,30 @@
+
+#Python 
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+ipynb_checkpoints/
+
+#VS Code
+.vscode/
+.history/
+
+#Environments & Secrets
+*.env
+*.env.local
+*.env.production
+
+#ML / Data Science
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.pickle
+*.pkl
+*.joblib
+logs/
+runs/
+data/
+datasets/
